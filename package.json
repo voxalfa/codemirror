@@ -20,6 +20,7 @@
   "sideEffects": false,
   "scripts": {
     "lint": "biome check .",
+    "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
@@ -48,6 +49,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "~7.0.2",
+    "vitest": "^5.1.2",
     "vscode-languageserver-protocol": "^3.18.5"
   },
   "peerDependenciesMeta": {
