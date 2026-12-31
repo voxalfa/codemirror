@@ -1,0 +1,58 @@
+{
+  "name": "@voxalfa/codemirror",
+  "version": "0.1.0",
+  "description": "CodeMirror setup and utilities for Voxalfa editors",
+  "author": "LIOKA Ranarison Fiderana <luckasranarison@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/voxalfa/codemirror.git"
+  },
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./vim": "./src/vim.ts"
+  },
+  "types": "./src/index.ts",
+  "sideEffects": false,
+  "scripts": {
+    "lint": "biome check .",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lsp-client": "^6.3.0",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.15",
+    "@lezer/highlight": "^1.2.5",
+    "@replit/codemirror-vim": "^6.4.0",
+    "lucide-react": "^1.72.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vscode-languageserver-protocol": "^3.18.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lsp-client": "^6.3.0",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.15",
+    "@lezer/highlight": "^1.2.5",
+    "@replit/codemirror-vim": "^6.4.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.72.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "~7.0.2",
+    "vscode-languageserver-protocol": "^3.18.5"
+  },
+  "peerDependenciesMeta": {
+    "@replit/codemirror-vim": {
+      "optional": true
+    }
+  }
+}
