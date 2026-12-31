@@ -1,5 +1,6 @@
 export * from "./cleanup";
 export * from "./codeActions";
+export * from "./cursor";
 export * from "./diagnostics";
 export * from "./folding";
 export * from "./language";
